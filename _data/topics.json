@@ -6,7 +6,7 @@
         "id": "fusion",
         "name": "Data fusion & transfer learning",
         "short": "Data fusion & transfer",
-        "question": "When does combining multiple sources improve estimation and how?"
+        "question": "When does combining multiple heterogeneous sources improve estimation, and how to combine?"
       },
       {
         "id": "causal",
