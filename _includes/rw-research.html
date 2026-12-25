@@ -3,18 +3,37 @@
     <h1>Research</h1>
     <a href="https://scholar.google.com/citations?user=1mO8fMgAAAAJ&amp;hl=en"><svg class="icon " aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a>
   </div>
-  <div class="filters enhanced" hidden>
-    <label class="query"><svg class="icon " aria-hidden="true"><use href="#i-search"/></svg><input type="search" aria-label="Search publications" placeholder="Search by title, author, journal or year"></label>
-    <select aria-label="Research area" id="area">
-      <option value="">All research areas</option><option value="fusion">Data fusion</option>
-      <option value="causal">Causal inference</option><option value="learning">Statistical learning</option>
-    </select>
-    <select aria-label="Publication type" id="type">
-      <option value="">All publication types</option><option value="journal">Journal articles</option>
-      <option value="conference">Conference papers</option><option value="revision">Invited revisions</option><option value="preprint">Preprints</option>
-    </select>
+  <div class="library">
+    <aside class="topic-panel enhanced" hidden aria-label="Filter publications by topic">
+      <button type="button" data-topic="">All topics <span></span></button>
+      {% for group in site.data.topics %}
+      <div class="topic-group">
+        <h2>{{ group.name }}</h2>
+        {% for topic in group.topics %}
+        <button type="button" data-topic="{{ topic.id }}">{{ topic.name | escape }} <span></span></button>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </aside>
+    <div class="results">
+      <div class="filters enhanced" hidden>
+        <label class="query"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input type="search" aria-label="Search publications" placeholder="Search by topic, title, author or year"></label>
+        <select aria-label="Research topic" id="area">
+          <option value="">All topics</option>
+          {% for group in site.data.topics %}
+          <optgroup label="{{ group.name }}">
+            {% for topic in group.topics %}<option value="{{ topic.id }}">{{ topic.name | escape }}</option>{% endfor %}
+          </optgroup>
+          {% endfor %}
+        </select>
+        <select aria-label="Publication type" id="type">
+          <option value="">All publication types</option><option value="journal">Journal articles</option>
+          <option value="conference">Conference papers</option><option value="revision">Invited revisions</option><option value="preprint">Preprints</option>
+        </select>
+      </div>
+      <div class="status"><div><span role="status" id="count">{{ site.data.papers | size }} works</span><button id="reset" hidden>Clear filters</button></div>{% include rw-legend.html %}</div>
+      <div class="records">{% for paper in site.data.papers %}{% include rw-paper.html %}{% endfor %}</div>
+      <p id="empty" hidden>No papers match these filters. Try a different search or clear the filters.</p>
+    </div>
   </div>
-  <div class="status"><div><span role="status" id="count">{{ site.data.papers | size }} works</span><button id="reset" hidden>Clear filters</button></div>{% include rw-legend.html %}</div>
-  <div class="records">{% for paper in site.data.papers %}{% include rw-paper.html %}{% endfor %}</div>
-  <p id="empty" hidden>No papers match your search. Try a different name or clear the filters.</p>
 </div>

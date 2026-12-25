@@ -19,9 +19,11 @@
     "arxiv": "2408.05386",
     "code": "https://github.com/ryw-stats/MR.DEEM",
     "area": [
-      "causal"
+      "mr",
+      "causal",
+      "genetics"
     ],
-    "keywords": "DEEM JASA MR Mendelian randomisation",
+    "keywords": "DEEM JASA MR Mendelian randomisation instrumental variables IV weak instruments SNPs horizontal pleiotropy summary statistics one-sample two-sample",
     "featured": true,
     "software": {
       "name": "MR.DEEM",
@@ -51,9 +53,10 @@
     "url": "https://www.jmlr.org/papers/v27/24-1272.html",
     "arxiv": "2309.09872",
     "area": [
-      "learning"
+      "subsampling",
+      "large-scale"
     ],
-    "keywords": "JMLR",
+    "keywords": "JMLR MAS moment assisted maximum likelihood estimation big data",
     "featured": true
   },
   {
@@ -78,9 +81,11 @@
     "details": "Applications and Case Studies, in press",
     "url": "https://doi.org/10.1080/01621459.2026.2751737",
     "area": [
-      "causal"
+      "mediation",
+      "causal",
+      "genetics"
     ],
-    "keywords": "JASA"
+    "keywords": "JASA TLR multiple testing FDR false discovery rate DNA methylation CpG epigenetics EWAS"
   },
   {
     "id": "cox-subsampling",
@@ -100,9 +105,10 @@
     "url": "https://doi.org/10.1080/10618600.2026.2702530",
     "arxiv": "2501.06924",
     "area": [
-      "learning"
+      "subsampling",
+      "large-scale"
     ],
-    "keywords": "JCGS"
+    "keywords": "JCGS survival analysis censored time to event partial likelihood big data"
   },
   {
     "id": "efficient-fusion",
@@ -130,7 +136,7 @@
     "area": [
       "fusion"
     ],
-    "keywords": "JASA",
+    "keywords": "JASA data integration efficiency bound external summary data transportability",
     "featured": true
   },
   {
@@ -153,7 +159,8 @@
     "arxiv": "2504.08294",
     "area": [
       "causal"
-    ]
+    ],
+    "keywords": "partial identification bounds semiparametric efficiency counterfactuals"
   },
   {
     "id": "maximin-design",
@@ -174,8 +181,9 @@
     "url": "https://doi.org/10.5705/ss.202024.0359",
     "arxiv": "2312.10596",
     "area": [
-      "learning"
-    ]
+      "two-phase"
+    ],
+    "keywords": "two phase sampling design phase II optimal design semiparametric efficiency cost constrained data collection"
   },
   {
     "id": "one-step",
@@ -195,8 +203,10 @@
     "url": "https://doi.org/10.1111/sjos.70022",
     "arxiv": "2407.13446",
     "area": [
-      "learning"
-    ]
+      "subsampling",
+      "large-scale"
+    ],
+    "keywords": "SOS subsampling scalable estimation big data"
   },
   {
     "id": "mediation-review",
@@ -221,8 +231,11 @@
     "details": "12, 337–360",
     "url": "https://doi.org/10.1146/annurev-statistics-040622-031653",
     "area": [
-      "causal"
-    ]
+      "mediation",
+      "causal",
+      "genetics"
+    ],
+    "keywords": "genomics phenotypes mediators direct and indirect effects"
   },
   {
     "id": "sharp-bounds",
@@ -244,7 +257,8 @@
     "url": "https://doi.org/10.5705/ss.202021.0351",
     "area": [
       "causal"
-    ]
+    ],
+    "keywords": "randomized experiments finite population inference noncompliance Wald estimator variance bounds partial identification"
   },
   {
     "id": "fusion-extraction",
@@ -264,9 +278,11 @@
     "details": "110(4), 1023–1040",
     "url": "https://doi.org/10.1093/biomet/asad013",
     "area": [
-      "fusion"
+      "fusion",
+      "mr"
     ],
-    "featured": true
+    "featured": true,
+    "keywords": "meta-analysis distributed estimation data integration Mendelian randomisation MR invalid instruments"
   },
   {
     "id": "distributed-imputation",
@@ -286,10 +302,10 @@
     "details": "24(68), 1–52",
     "url": "https://www.jmlr.org/papers/v24/21-0673.html",
     "area": [
-      "fusion",
-      "learning"
+      "missing",
+      "large-scale"
     ],
-    "keywords": "JMLR"
+    "keywords": "JMLR kernel sieve distributed computing missing outcomes scalable estimation big data"
   },
   {
     "id": "two-stage",
@@ -312,8 +328,11 @@
     "details": "173, 107505",
     "url": "https://doi.org/10.1016/j.csda.2022.107505",
     "area": [
-      "learning"
-    ]
+      "subsampling",
+      "missing",
+      "large-scale"
+    ],
+    "keywords": "AIPW augmented inverse probability weighting missing responses propensity score big data"
   },
   {
     "id": "quarantine",
@@ -332,8 +351,9 @@
     "details": "78(2), 691–700",
     "url": "https://doi.org/10.1111/biom.13444",
     "area": [
-      "learning"
-    ]
+      "health"
+    ],
+    "keywords": "epidemiology public health incubation periods kernel estimation individualized quarantine rules"
   },
   {
     "id": "data-fusion-commentary",
@@ -355,8 +375,10 @@
     "details": "191(4), 674–678",
     "url": "https://doi.org/10.1093/aje/kwab194",
     "area": [
-      "fusion"
-    ]
+      "fusion",
+      "missing"
+    ],
+    "keywords": "data integration missing covariates imputation validation data partial identification regression"
   },
   {
     "id": "beyond-robust",
@@ -376,8 +398,9 @@
     "details": "155, 107111",
     "url": "https://doi.org/10.1016/j.csda.2020.107111",
     "area": [
-      "fusion"
-    ]
+      "missing"
+    ],
+    "keywords": "missing outcomes multiple robustness model misspecification nonparametric estimation"
   },
   {
     "id": "correlation-shift",
@@ -398,7 +421,7 @@
     "area": [
       "learning"
     ],
-    "keywords": "ICLR"
+    "keywords": "ICLR out of distribution OOD generalization spurious correlations domain generalization distribution shift"
   },
   {
     "id": "excess-risk",
@@ -421,7 +444,7 @@
     "area": [
       "learning"
     ],
-    "keywords": "NeurIPS",
+    "keywords": "NeurIPS machine learning theory algorithmic stability generalization bounds nonconvex optimization empirical risk minimization",
     "arxiv": "2012.02456"
   },
   {
@@ -447,10 +470,9 @@
     "url": "https://doi.org/10.1109/CVPR52688.2022.00047",
     "arxiv": "2203.11528",
     "area": [
-      "causal",
       "learning"
     ],
-    "keywords": "CVPR",
+    "keywords": "CVPR OOD domain generalization distribution shift causal invariance robust prediction",
     "featured": true
   },
   {
@@ -474,7 +496,7 @@
     "area": [
       "fusion"
     ],
-    "keywords": "dShrink JRSSB summary data",
+    "keywords": "dShrink JRSSB summary data data integration transfer learning shrinkage population heterogeneity",
     "software": {
       "name": "dShrink",
       "art": "fusion",
@@ -499,8 +521,10 @@
     "url": "https://arxiv.org/abs/2612.22799",
     "arxiv": "2612.22799",
     "area": [
-      "learning"
-    ]
+      "learning",
+      "synthetic"
+    ],
+    "keywords": "AWARE recursive learning machine learning theory synthetic outcomes gradient flow prediction high dimensional"
   },
   {
     "id": "synthetic-gwas",
@@ -522,10 +546,11 @@
     "venue": "medRxiv",
     "url": "https://doi.org/10.64898/2026.12.13.26370337",
     "area": [
-      "fusion",
-      "learning"
+      "synthetic",
+      "genetics",
+      "missing"
     ],
-    "keywords": "GWAS"
+    "keywords": "GWAS SynPAL synthetic phenotypes association testing biobank likelihood missing phenotypes"
   },
   {
     "id": "mediation-confounding",
@@ -544,9 +569,11 @@
     "url": "https://arxiv.org/abs/2606.17232",
     "arxiv": "2606.17232",
     "area": [
-      "fusion",
-      "causal"
-    ]
+      "mediation",
+      "causal",
+      "fusion"
+    ],
+    "keywords": "data integration instrumental variables IV natural direct and indirect effects gene expression dementia"
   },
   {
     "id": "nhanes",
@@ -569,8 +596,10 @@
     "url": "https://arxiv.org/abs/2612.37004",
     "arxiv": "2612.37004",
     "area": [
+      "health",
       "learning"
-    ]
+    ],
+    "keywords": "wearables physical activity accelerometer functional data analysis longitudinal neural networks LMMNN random effects"
   },
   {
     "id": "gradient-flow",
@@ -596,7 +625,8 @@
     "arxiv": "2605.27991",
     "area": [
       "learning"
-    ]
+    ],
+    "keywords": "machine learning theory optimization variance components restricted maximum likelihood REML kernel methods early stopping"
   },
   {
     "id": "denoising",
@@ -617,8 +647,11 @@
     "url": "https://arxiv.org/abs/2501.00212",
     "arxiv": "2501.00212",
     "area": [
-      "learning"
-    ]
+      "measurement",
+      "learning",
+      "health"
+    ],
+    "keywords": "generative models RKHS digital health continuous glucose monitoring CGM epidemiology"
   },
   {
     "id": "iv-transfer",
@@ -642,9 +675,12 @@
     "url": "https://arxiv.org/abs/2610.05680",
     "arxiv": "2610.05680",
     "area": [
+      "causal",
       "fusion",
-      "causal"
-    ]
+      "mr",
+      "genetics"
+    ],
+    "keywords": "KNIVES transfer learning weak instruments IV Mendelian randomisation MR UK Biobank"
   },
   {
     "id": "syn-palm",
@@ -667,10 +703,11 @@
     "venue": "Research Square",
     "url": "https://doi.org/10.21203/rs.3.rs-10020822/v1",
     "area": [
-      "fusion",
-      "learning"
+      "synthetic",
+      "genetics",
+      "missing"
     ],
-    "keywords": "synpalm syn-palm GWAS",
+    "keywords": "synpalm syn-palm GWAS proteomics plasma proteins genome wide association studies UK Biobank missing phenotypes",
     "code": "https://github.com/haoyu-yang001/SynPALM",
     "software": {
       "name": "Syn-PALM",
@@ -698,10 +735,10 @@
     "url": "https://arxiv.org/abs/2405.18722",
     "arxiv": "2405.18722",
     "area": [
-      "fusion",
-      "learning"
+      "missing",
+      "fusion"
     ],
-    "keywords": "DEFUSE"
+    "keywords": "DEFUSE semi supervised learning missing covariates missing at random MAR unlabeled data integration distribution shift"
   },
   {
     "id": "generative-inference",
@@ -722,8 +759,9 @@
     "url": "https://arxiv.org/abs/2603.05396",
     "arxiv": "2603.05396",
     "area": [
-      "learning"
-    ]
+      "synthetic"
+    ],
+    "keywords": "generative models artificial intelligence uncertainty quantification review"
   },
   {
     "id": "interference",
@@ -746,7 +784,8 @@
     "arxiv": "2510.10508",
     "area": [
       "causal"
-    ]
+    ],
+    "keywords": "spillover effects latent groups network interference causal identification"
   },
   {
     "id": "endogenous-exposures",
@@ -767,6 +806,7 @@
     "arxiv": "2408.06211",
     "area": [
       "causal"
-    ]
+    ],
+    "keywords": "endogeneity extreme quantile regression identification"
   }
 ]

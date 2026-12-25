@@ -27,21 +27,21 @@
   <section class="areas" id="research-interests">
     <div class="heading"><h2>Research interests</h2><a href="/cv/">All publications <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
     <div class="topics">
-      <a href="/cv/?area=fusion">
-        <img src="/assets/ruoyu/fusion.svg" width="360" height="126" alt="">
-        <h3>Data fusion <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
-        <p>How can we combine studies when their populations differ or some sources are biased?</p>
+      {% for topic in site.data.topics.first.topics %}
+      <a href="/cv/?area={{ topic.id }}">
+        <img src="/assets/ruoyu/{{ topic.id }}.svg" width="360" height="126" alt="">
+        <h3>{{ topic.short | default: topic.name | escape }} <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
+        <p>{{ topic.question | escape }}</p>
       </a>
-      <a href="/cv/?area=causal">
-        <img src="/assets/ruoyu/causal.svg" width="360" height="126" alt="">
-        <h3>Causal inference <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
-        <p>What can genetic variants and other instruments tell us about the causes of disease?</p>
-      </a>
-      <a href="/cv/?area=learning">
-        <img src="/assets/ruoyu/learning.svg" width="360" height="126" alt="">
-        <h3>Statistical learning <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
-        <p>When can synthetic data or a carefully chosen subsample improve statistical inference?</p>
-      </a>
+      {% endfor %}
+    </div>
+    <div class="more-topics">
+      {% for group in site.data.topics offset:1 %}
+      <div>
+        <h3>{{ group.name }}</h3>
+        <ul>{% for topic in group.topics %}<li><a href="/cv/?area={{ topic.id }}">{{ topic.name | escape }}</a></li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
     </div>
   </section>
   <section class="block" id="representative-papers">

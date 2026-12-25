@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Research areas",
+    "topics": [
+      {
+        "id": "fusion",
+        "name": "Data fusion & transfer learning",
+        "short": "Data fusion & transfer",
+        "question": "When can information from one population improve estimates for another?"
+      },
+      {
+        "id": "causal",
+        "name": "Causal inference",
+        "question": "How can we identify causal effects when some confounders go unmeasured?"
+      },
+      {
+        "id": "learning",
+        "name": "Machine learning",
+        "question": "When will a model make reliable predictions as the data distribution changes?"
+      },
+      {
+        "id": "large-scale",
+        "name": "Large-scale inference",
+        "question": "How much precision can we retain when we analyze only a subsample of a large dataset?"
+      },
+      {
+        "id": "synthetic",
+        "name": "Synthetic data",
+        "question": "Can synthetic phenotypes improve genetic discovery in biobanks?"
+      },
+      {
+        "id": "missing",
+        "name": "Missing data",
+        "question": "How can we estimate population averages when some participants’ responses are missing?"
+      }
+    ]
+  },
+  {
+    "name": "Specific topics",
+    "topics": [
+      {
+        "id": "mr",
+        "name": "Mendelian randomization"
+      },
+      {
+        "id": "mediation",
+        "name": "Causal mediation"
+      },
+      {
+        "id": "two-phase",
+        "name": "Two-phase sampling"
+      },
+      {
+        "id": "subsampling",
+        "name": "Subsampling"
+      },
+      {
+        "id": "measurement",
+        "name": "Measurement error"
+      }
+    ]
+  },
+  {
+    "name": "Applications",
+    "topics": [
+      {
+        "id": "genetics",
+        "name": "Genetics & genomics"
+      },
+      {
+        "id": "health",
+        "name": "Population & digital health"
+      }
+    ]
+  }
+]
