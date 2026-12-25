@@ -121,8 +121,40 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
+  # Sample material from the original theme, kept as examples in the repository.
+  - _portfolio/1-gsra.md
+  - _publications/2020-07-16-centinela.md
+  - _publications/2020-11-19-pruebasMES.md
+  - _publications/2021-03-31-Lilly.md
+  - _publications/2021-04-13-EntrevistaUW.md
+  - _publications/2021-04-14-WHO.md
+  - _publications/2021-04-22-Vacunas.md
+  - _publications/Proposal
+  - _talks/BP.md
+  - _talks/coexpression.md
+  - _talks/link_prediction.md
+  - _talks/scalability.md
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - _pages/archive-layout-with-content.md
+  - _pages/category-archive.html
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/tag-archive.html
+  - _pages/talkmap.html
+  - _pages/teaching.html
+  - _pages/year-archive.html
+  - talkmap/
+  - markdown_generator/
+  - talkmap.ipynb
+  - talkmap.py
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

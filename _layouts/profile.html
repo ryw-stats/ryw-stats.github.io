@@ -41,6 +41,7 @@
   {% when "research" %}{% include rw-research.html %}
   {% when "talks" %}{% include rw-talks.html %}
   {% when "software" %}{% include rw-software.html %}
+  {% when "directory" %}<section class="wrap"><div class="intro"><h1>Site map</h1></div>{{ content }}</section>
   {% else %}<section class="wrap intro"><h1>Page not found</h1><p><a href="/">Return to the homepage</a></p></section>
   {% endcase %}
 </main>
