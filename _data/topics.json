@@ -6,12 +6,12 @@
         "id": "fusion",
         "name": "Data fusion & transfer learning",
         "short": "Data fusion & transfer",
-        "question": "When can information from multiple sources improve estimation, and how can we achieve the maximum improvement?"
+        "question": "When does combining multiple sources improve estimation and how?"
       },
       {
         "id": "causal",
         "name": "Causal inference",
-        "question": "How can we identify and infer causal effects under complex causal mechanisms with possibly unmeasured variables?"
+        "question": "How can we identify and infer causal effects under complex causal mechanisms with unmeasured variables?"
       },
       {
         "id": "learning",
@@ -21,17 +21,17 @@
       {
         "id": "large-scale",
         "name": "Large-scale data",
-        "question": "How can we effectively extract information from large-scale data with affordable computational cost?"
+        "question": "How can we extract information from large-scale data with affordable computational cost?"
       },
       {
         "id": "synthetic",
         "name": "Synthetic data",
-        "question": "When does synthetic data help, and how much improvement can we achieve? How can we achieve the maximum improvement"
+        "question": "When does synthetic data help, and how can we make it helpful?"
       },
       {
         "id": "missing",
         "name": "Missing data",
-        "question": "How can we robustly and efficiently estimate parameters with missing data?"
+        "question": "How to robustly and efficiently infer parameters with missing data?"
       }
     ]
   },
