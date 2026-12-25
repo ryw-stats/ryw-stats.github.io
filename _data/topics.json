@@ -11,7 +11,7 @@
       {
         "id": "causal",
         "name": "Causal inference",
-        "question": "How can we identify and infer causal effects under complex causal mechanisms with unmeasured variables?"
+        "question": "How to identify causal pathways and infer causal effects in the presence of unmeasured variables?"
       },
       {
         "id": "learning",
