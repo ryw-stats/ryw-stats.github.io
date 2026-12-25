@@ -47,7 +47,8 @@
   <section class="block" id="representative-papers">
     <div class="heading"><h2>Selected publications</h2><a href="/cv/">View all <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
     <div class="records">
-      {% for paper in site.data.papers %}{% if paper.featured %}{% include rw-paper.html %}{% endif %}{% endfor %}
+      {% assign ordered_papers = site.data.papers | sort: "featured" %}
+      {% for paper in ordered_papers %}{% if paper.featured %}{% include rw-paper.html %}{% endif %}{% endfor %}
     </div>
     {% include rw-legend.html %}
   </section>

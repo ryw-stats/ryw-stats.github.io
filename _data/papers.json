@@ -24,7 +24,7 @@
       "genetics"
     ],
     "keywords": "DEEM JASA MR Mendelian randomisation instrumental variables IV weak instruments SNPs horizontal pleiotropy summary statistics one-sample two-sample",
-    "featured": true,
+    "featured": 1,
     "software": {
       "name": "MR.DEEM",
       "art": "causal",
@@ -57,7 +57,7 @@
       "large-scale"
     ],
     "keywords": "JMLR MAS moment assisted maximum likelihood estimation big data",
-    "featured": true
+    "featured": 2
   },
   {
     "id": "tail-likelihood",
@@ -85,7 +85,8 @@
       "causal",
       "genetics"
     ],
-    "keywords": "JASA TLR multiple testing FDR false discovery rate DNA methylation CpG epigenetics EWAS"
+    "keywords": "JASA TLR multiple testing FDR false discovery rate DNA methylation CpG epigenetics EWAS",
+    "featured": 6
   },
   {
     "id": "cox-subsampling",
@@ -137,7 +138,7 @@
       "fusion"
     ],
     "keywords": "JASA data integration efficiency bound external summary data transportability",
-    "featured": true
+    "featured": 5
   },
   {
     "id": "causal-attribution",
@@ -281,7 +282,7 @@
       "fusion",
       "mr"
     ],
-    "featured": true,
+    "featured": 3,
     "keywords": "meta-analysis distributed estimation data integration Mendelian randomisation MR invalid instruments"
   },
   {
@@ -305,7 +306,8 @@
       "missing",
       "large-scale"
     ],
-    "keywords": "JMLR kernel sieve distributed computing missing outcomes scalable estimation big data"
+    "keywords": "JMLR kernel sieve distributed computing missing outcomes scalable estimation big data",
+    "featured": 4
   },
   {
     "id": "two-stage",
@@ -473,7 +475,7 @@
       "learning"
     ],
     "keywords": "CVPR OOD domain generalization distribution shift causal invariance robust prediction",
-    "featured": true
+    "featured": 7
   },
   {
     "id": "divide-and-shrink",
@@ -501,7 +503,8 @@
       "name": "dShrink",
       "art": "fusion",
       "description": "R scripts to reproduce the simulations and data analyses in our study of transfer estimation. The method combines summary statistics from a target population and external populations."
-    }
+    },
+    "featured": 8
   },
   {
     "id": "checkpoint-ensemble",
@@ -807,6 +810,7 @@
     "area": [
       "causal"
     ],
-    "keywords": "endogeneity extreme quantile regression identification"
+    "keywords": "endogeneity extreme quantile regression identification",
+    "featured": 9
   }
 ]
