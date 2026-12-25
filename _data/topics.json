@@ -11,7 +11,7 @@
       {
         "id": "causal",
         "name": "Causal inference",
-        "question": "How can we identify causal pathways and infer causal effects when the available information is weak or incomplete?"
+        "question": "How can we identify causal pathways and infer causal effects with incomplete information?"
       },
       {
         "id": "learning",
