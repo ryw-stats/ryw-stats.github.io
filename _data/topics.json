@@ -6,32 +6,32 @@
         "id": "fusion",
         "name": "Data fusion & transfer learning",
         "short": "Data fusion & transfer",
-        "question": "When can information from one population improve estimates for another?"
+        "question": "When can information from multiple sources improve estimation, and how can we achieve the maximum improvement?"
       },
       {
         "id": "causal",
         "name": "Causal inference",
-        "question": "How can we identify causal effects when some confounders go unmeasured?"
+        "question": "How can we identify and infer causal effects under complex causal mechanisms with possibly unmeasured variables?"
       },
       {
         "id": "learning",
         "name": "Machine learning",
-        "question": "When will a model make reliable predictions as the data distribution changes?"
+        "question": "When will a model trained on real or synthetic data make reliable predictions?"
       },
       {
         "id": "large-scale",
-        "name": "Large-scale inference",
-        "question": "How much precision can we retain when we analyze only a subsample of a large dataset?"
+        "name": "Large-scale data",
+        "question": "How can we effectively extract information from large-scale data with affordable computational cost?"
       },
       {
         "id": "synthetic",
         "name": "Synthetic data",
-        "question": "Can synthetic phenotypes improve genetic discovery in biobanks?"
+        "question": "When does synthetic data help, and how much improvement can we achieve? How can we achieve the maximum improvement"
       },
       {
         "id": "missing",
         "name": "Missing data",
-        "question": "How can we estimate population averages when some participants’ responses are missing?"
+        "question": "How can we robustly and efficiently estimate parameters with missing data?"
       }
     ]
   },
