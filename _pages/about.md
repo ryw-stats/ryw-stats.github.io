@@ -36,7 +36,7 @@ Representative Papers
 6. Yang, H.<sup>1</sup>, **Wang, R.<sup>1</sup>**, Lin, Y., and Lin, X.<sup>*</sup> (2026+), A tail likelihood ratio method for large-scale causal mediation test in epigenome-wide studies. _Journal of the American Statistical Association: ACS (JASA ACS)_, in press.
 7. **Wang, R.<sup>1</sup>**, Yi, M.<sup>1</sup>, Chen, Z., and Zhu, S. (2022), Out-of-distribution generalization with causal invariant transformations. _IEEE Conference on Computer Vision and Pattern Recognition (CVPR)_, 375--385.
 8. **Wang, R.** and Lin, X.<sup>*</sup> (2026+), Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics. Revision invited by _Journal of the Royal Statistical Society: Series B_.
-9. **Wang, R.** and Miao, W.<sup>*</sup> (2026+), Causal Effect Identification and Inference with Endogenous Exposures and a Light-tailed Error. arXiv:2408.06211.
+9. **Wang, R.** and Miao, W.<sup>*</sup> (2026+), Extreme-based Causal Effect Identification and Inference with Endogenous Exposures and a Light-tailed Error. arXiv:2408.06211.
 
 
 <sup>1</sup> : equal contribution; <sup>*</sup> : corresponding author. A full list of publications can be found in the "Research" section in the upper-left corner of this website.
