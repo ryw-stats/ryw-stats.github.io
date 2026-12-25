@@ -1,0 +1,23 @@
+<div class="wrap catalog">
+  <div class="intro"><h1>Talks &amp; seminars</h1></div>
+  <div class="filters enhanced" hidden>
+    <label class="query"><svg class="icon " aria-hidden="true"><use href="#i-search"/></svg><input type="search" aria-label="Search talks" placeholder="Search by topic, venue or year"></label>
+    <select aria-label="Event type" id="type">
+      <option value="">All events</option><option>Invited talk</option><option>Seminar</option>
+      <option>Conference talk</option><option>Session chair</option>
+    </select>
+  </div>
+  <div class="status"><div><span role="status" id="count">{{ site.data.presentations | size }} events</span><button id="reset" hidden>Clear filters</button></div></div>
+  <div class="records">
+    {% for talk in site.data.presentations %}
+    <article class="record talk" data-type="{{ talk.type }}">
+      <div class="date">{{ talk.date }}</div>
+      <div class="info"><span class="event">{{ talk.type }}</span>
+        <h3>{% if talk.url %}<a href="{{ talk.url | escape }}">{{ talk.title | escape }} <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a>{% else %}{{ talk.title | escape }}{% endif %}</h3>
+        <p>{{ talk.venue | escape }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p id="empty" hidden>No events match your search. Try a different topic or clear the filters.</p>
+</div>

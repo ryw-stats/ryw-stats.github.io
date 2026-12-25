@@ -1,0 +1,772 @@
+[
+  {
+    "id": "deem",
+    "title": "Debiased estimating equation method for robust and efficient Mendelian randomization using a large number of correlated weak and invalid instruments",
+    "authors": [
+      "R. Wang",
+      "H. Zhang",
+      "X. Lin"
+    ],
+    "equal": [],
+    "corresponding": [
+      2
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Journal of the American Statistical Association",
+    "details": "Theory and Methods, in press",
+    "url": "https://doi.org/10.1080/01621459.2026.2760590",
+    "arxiv": "2408.05386",
+    "code": "https://github.com/ryw-stats/MR.DEEM",
+    "area": [
+      "causal"
+    ],
+    "keywords": "DEEM JASA MR Mendelian randomisation",
+    "featured": true,
+    "software": {
+      "name": "MR.DEEM",
+      "art": "causal",
+      "description": "An R package for one- and two-sample Mendelian randomization. It estimates causal effects when genetic instruments are weak or correlated."
+    }
+  },
+  {
+    "id": "moment-mle",
+    "title": "A moment-assisted approach for improving subsampling-based MLE with large-scale data",
+    "authors": [
+      "M. Su",
+      "Q. Wang",
+      "R. Wang"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      2
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Journal of Machine Learning Research",
+    "details": "27(279), 1–102",
+    "url": "https://www.jmlr.org/papers/v27/24-1272.html",
+    "arxiv": "2309.09872",
+    "area": [
+      "learning"
+    ],
+    "keywords": "JMLR",
+    "featured": true
+  },
+  {
+    "id": "tail-likelihood",
+    "title": "A tail likelihood ratio method for large-scale causal mediation tests in epigenome-wide studies",
+    "authors": [
+      "H. Yang",
+      "R. Wang",
+      "Y. Lin",
+      "X. Lin"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      3
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Journal of the American Statistical Association",
+    "details": "Applications and Case Studies, in press",
+    "url": "https://doi.org/10.1080/01621459.2026.2751737",
+    "area": [
+      "causal"
+    ],
+    "keywords": "JASA"
+  },
+  {
+    "id": "cox-subsampling",
+    "title": "Moment-assisted subsampling method for Cox proportional hazards model with large-scale data",
+    "authors": [
+      "M. Su",
+      "R. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Journal of Computational and Graphical Statistics",
+    "details": "Published online",
+    "url": "https://doi.org/10.1080/10618600.2026.2702530",
+    "arxiv": "2501.06924",
+    "area": [
+      "learning"
+    ],
+    "keywords": "JCGS"
+  },
+  {
+    "id": "efficient-fusion",
+    "title": "Semiparametric efficient fusion of individual data and summary statistics",
+    "authors": [
+      "W. Hu",
+      "R. Wang",
+      "W. Li",
+      "W. Miao"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      2,
+      3
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Journal of the American Statistical Association",
+    "details": "Theory and Methods, in press",
+    "url": "https://doi.org/10.1080/01621459.2026.2659379",
+    "arxiv": "2210.00200",
+    "area": [
+      "fusion"
+    ],
+    "keywords": "JASA",
+    "featured": true
+  },
+  {
+    "id": "causal-attribution",
+    "title": "Statistical inference for the probability of necessity for causal attribution",
+    "authors": [
+      "P. Zhang",
+      "R. Wang",
+      "W. Miao"
+    ],
+    "equal": [],
+    "corresponding": [
+      2
+    ],
+    "year": null,
+    "type": "journal",
+    "venue": "Biometrics",
+    "details": "In press",
+    "url": "https://journal.biometricsociety.org/home/papers-to-appear",
+    "arxiv": "2504.08294",
+    "area": [
+      "causal"
+    ]
+  },
+  {
+    "id": "maximin-design",
+    "title": "A maximin optimal approach for sampling designs in two-phase studies",
+    "authors": [
+      "R. Wang",
+      "Q. Wang",
+      "W. Miao"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": null,
+    "type": "journal",
+    "venue": "Statistica Sinica",
+    "details": "In press",
+    "url": "https://doi.org/10.5705/ss.202024.0359",
+    "arxiv": "2312.10596",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "one-step",
+    "title": "Subsampled one-step estimation for fast statistical inference",
+    "authors": [
+      "M. Su",
+      "R. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2025,
+    "type": "journal",
+    "venue": "Scandinavian Journal of Statistics",
+    "details": "52(4), 2187–2208",
+    "url": "https://doi.org/10.1111/sjos.70022",
+    "arxiv": "2407.13446",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "mediation-review",
+    "title": "Causal mediation analysis for integrating exposure, genomic, and phenotype data",
+    "authors": [
+      "H. Yang",
+      "Z. Liu",
+      "R. Wang",
+      "E.-Y. Lai",
+      "J. Schwartz",
+      "A. A. Baccarelli",
+      "Y.-T. Huang",
+      "X. Lin"
+    ],
+    "equal": [],
+    "corresponding": [
+      7
+    ],
+    "year": 2025,
+    "type": "journal",
+    "venue": "Annual Review of Statistics and Its Application",
+    "details": "12, 337–360",
+    "url": "https://doi.org/10.1146/annurev-statistics-040622-031653",
+    "area": [
+      "causal"
+    ]
+  },
+  {
+    "id": "sharp-bounds",
+    "title": "Sharp bounds for variance of treatment effect estimators in the presence of covariates",
+    "authors": [
+      "R. Wang",
+      "Q. Wang",
+      "W. Miao",
+      "X. Zhou"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2024,
+    "type": "journal",
+    "venue": "Statistica Sinica",
+    "details": "34(2), 999–1021",
+    "url": "https://doi.org/10.5705/ss.202021.0351",
+    "area": [
+      "causal"
+    ]
+  },
+  {
+    "id": "fusion-extraction",
+    "title": "A robust fusion-extraction procedure with summary statistics in the presence of biased sources",
+    "authors": [
+      "R. Wang",
+      "Q. Wang",
+      "W. Miao"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2023,
+    "type": "journal",
+    "venue": "Biometrika",
+    "details": "110(4), 1023–1040",
+    "url": "https://doi.org/10.1093/biomet/asad013",
+    "area": [
+      "fusion"
+    ],
+    "featured": true
+  },
+  {
+    "id": "distributed-imputation",
+    "title": "Distributed nonparametric regression imputation for missing response problems with large-scale data",
+    "authors": [
+      "R. Wang",
+      "M. Su",
+      "Q. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      2
+    ],
+    "year": 2023,
+    "type": "journal",
+    "venue": "Journal of Machine Learning Research",
+    "details": "24(68), 1–52",
+    "url": "https://www.jmlr.org/papers/v24/21-0673.html",
+    "area": [
+      "fusion",
+      "learning"
+    ],
+    "keywords": "JMLR"
+  },
+  {
+    "id": "two-stage",
+    "title": "A two-stage optimal subsampling estimation for missing data problems with large-scale data",
+    "authors": [
+      "M. Su",
+      "R. Wang",
+      "Q. Wang"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      2
+    ],
+    "year": 2022,
+    "type": "journal",
+    "venue": "Computational Statistics & Data Analysis",
+    "details": "173, 107505",
+    "url": "https://doi.org/10.1016/j.csda.2022.107505",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "quarantine",
+    "title": "Determination and estimation of optimal quarantine duration for infectious diseases with application to data analysis of COVID-19",
+    "authors": [
+      "R. Wang",
+      "Q. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2022,
+    "type": "journal",
+    "venue": "Biometrics",
+    "details": "78(2), 691–700",
+    "url": "https://doi.org/10.1111/biom.13444",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "data-fusion-commentary",
+    "title": "Invited commentary: Estimation and bounds under data fusion",
+    "authors": [
+      "W. Miao",
+      "W. Li",
+      "W. Hu",
+      "R. Wang",
+      "Z. Geng"
+    ],
+    "equal": [],
+    "corresponding": [
+      0
+    ],
+    "year": 2022,
+    "type": "journal",
+    "venue": "American Journal of Epidemiology",
+    "details": "191(4), 674–678",
+    "url": "https://doi.org/10.1093/aje/kwab194",
+    "area": [
+      "fusion"
+    ]
+  },
+  {
+    "id": "beyond-robust",
+    "title": "A beyond multiple robust approach for missing response problem",
+    "authors": [
+      "Q. Wang",
+      "M. Su",
+      "R. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2021,
+    "type": "journal",
+    "venue": "Computational Statistics & Data Analysis",
+    "details": "155, 107111",
+    "url": "https://doi.org/10.1016/j.csda.2020.107111",
+    "area": [
+      "fusion"
+    ]
+  },
+  {
+    "id": "correlation-shift",
+    "title": "Breaking correlation shift via conditional invariant regularizer",
+    "authors": [
+      "M. Yi",
+      "R. Wang",
+      "J. Sun",
+      "Z. Li",
+      "Z.-M. Ma"
+    ],
+    "equal": [],
+    "corresponding": [],
+    "year": 2023,
+    "type": "conference",
+    "venue": "11th International Conference on Learning Representations",
+    "url": "https://openreview.net/forum?id=-jTaz3CMk72",
+    "area": [
+      "learning"
+    ],
+    "keywords": "ICLR"
+  },
+  {
+    "id": "excess-risk",
+    "title": "Characterization of excess risk for locally strongly convex population risk",
+    "authors": [
+      "M. Yi",
+      "R. Wang",
+      "Z.-M. Ma"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [],
+    "year": 2022,
+    "type": "conference",
+    "venue": "Advances in Neural Information Processing Systems",
+    "details": "35, 21270–21285",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/8607450734c14f1e0e1c89d35e1a9218-Abstract.html",
+    "area": [
+      "learning"
+    ],
+    "keywords": "NeurIPS",
+    "arxiv": "2012.02456"
+  },
+  {
+    "id": "invariant-transformations",
+    "title": "Out-of-distribution generalization with causal invariant transformations",
+    "authors": [
+      "R. Wang",
+      "M. Yi",
+      "Z. Chen",
+      "S. Zhu"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      3
+    ],
+    "year": 2022,
+    "type": "conference",
+    "venue": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+    "details": "375–385",
+    "url": "https://doi.org/10.1109/CVPR52688.2022.00047",
+    "arxiv": "2203.11528",
+    "area": [
+      "causal",
+      "learning"
+    ],
+    "keywords": "CVPR",
+    "featured": true
+  },
+  {
+    "id": "divide-and-shrink",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics",
+    "authors": [
+      "R. Wang",
+      "X. Lin"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2026,
+    "type": "revision",
+    "venue": "Journal of the Royal Statistical Society, Series B (Statistical Methodology)",
+    "details": "Revision invited",
+    "url": "https://arxiv.org/abs/2606.08981",
+    "arxiv": "2606.08981",
+    "code": "https://github.com/ryw-stats/dShrink",
+    "area": [
+      "fusion"
+    ],
+    "keywords": "dShrink JRSSB summary data",
+    "software": {
+      "name": "dShrink",
+      "art": "fusion",
+      "description": "R scripts to reproduce the simulations and data analyses in our study of transfer estimation. The method combines summary statistics from a target population and external populations."
+    }
+  },
+  {
+    "id": "checkpoint-ensemble",
+    "title": "Synthetic outcome-augmented recursive learning as a checkpoint ensemble: Optimal weight selection and oracle prediction",
+    "authors": [
+      "R. Wang",
+      "Q. Bu",
+      "Z. Liu"
+    ],
+    "equal": [],
+    "corresponding": [
+      2
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.22799",
+    "arxiv": "2612.22799",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "synthetic-gwas",
+    "title": "A synthetic data-assisted likelihood approach for genome-wide association studies with missing discrete and continuous phenotypes",
+    "authors": [
+      "R. Wang",
+      "S. Song",
+      "X. Lin"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      2
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "medRxiv",
+    "url": "https://doi.org/10.64898/2026.12.13.26370337",
+    "area": [
+      "fusion",
+      "learning"
+    ],
+    "keywords": "GWAS"
+  },
+  {
+    "id": "mediation-confounding",
+    "title": "Semiparametric mediation analysis with separately observed mediator and outcome under unmeasured confounding",
+    "authors": [
+      "S. Li",
+      "R. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2606.17232",
+    "arxiv": "2606.17232",
+    "area": [
+      "fusion",
+      "causal"
+    ]
+  },
+  {
+    "id": "nhanes",
+    "title": "How predictable are daily physical activity trajectories? A deep functional mixed-effects analysis of NHANES accelerometry",
+    "authors": [
+      "M. Cámara",
+      "R. Wang",
+      "M. Matabuena"
+    ],
+    "equal": [
+      0,
+      2
+    ],
+    "corresponding": [
+      2
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2612.37004",
+    "arxiv": "2612.37004",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "gradient-flow",
+    "title": "Gradient-flow optimization as dynamic random-effects inference: Testing and early stopping with applications to deep learning",
+    "authors": [
+      "M. Yao",
+      "R. Wang",
+      "X. Lin",
+      "L. Liu",
+      "Z. Liu"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      4
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2605.27991",
+    "arxiv": "2605.27991",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "denoising",
+    "title": "Denoising data with measurement error using a reproducing kernel-based diffusion model",
+    "authors": [
+      "M. Yi",
+      "M. Matabuena",
+      "Z.-M. Ma",
+      "R. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      3
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2501.00212",
+    "arxiv": "2501.00212",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "iv-transfer",
+    "title": "Instrumental variable analysis in underrepresented subpopulations powered by knowledge transfer",
+    "authors": [
+      "R. Wang",
+      "Z. Xu",
+      "Z. Guo",
+      "X. Lin",
+      "M. Liu"
+    ],
+    "equal": [],
+    "corresponding": [
+      2,
+      3,
+      4
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2610.05680",
+    "arxiv": "2610.05680",
+    "area": [
+      "fusion",
+      "causal"
+    ]
+  },
+  {
+    "id": "syn-palm",
+    "title": "Synthetic phenotype assisted linear mixed models improve proteome-wide genetic discovery in incomplete biobank data",
+    "authors": [
+      "H. Yang",
+      "R. Wang",
+      "S. Song",
+      "X. Lin"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [
+      3
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "Research Square",
+    "url": "https://doi.org/10.21203/rs.3.rs-10020822/v1",
+    "area": [
+      "fusion",
+      "learning"
+    ],
+    "keywords": "synpalm syn-palm GWAS",
+    "code": "https://github.com/haoyu-yang001/SynPALM",
+    "software": {
+      "name": "Syn-PALM",
+      "art": "learning",
+      "description": "Code for genome-wide association studies with incomplete protein measurements. Syn-PALM uses predicted and observed measurements together in a linear mixed model."
+    }
+  },
+  {
+    "id": "blockwise-missing",
+    "title": "Adaptive and efficient learning with blockwise missing and semi-supervised data",
+    "authors": [
+      "Y. Li",
+      "R. Wang",
+      "Y. Wei",
+      "M. Liu"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2405.18722",
+    "arxiv": "2405.18722",
+    "area": [
+      "fusion",
+      "learning"
+    ],
+    "keywords": "DEFUSE"
+  },
+  {
+    "id": "generative-inference",
+    "title": "Harnessing synthetic data from generative AI for statistical inference",
+    "authors": [
+      "A. Abdel-Azim",
+      "R. Wang",
+      "X. Lin"
+    ],
+    "equal": [
+      0,
+      1
+    ],
+    "corresponding": [],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2603.05396",
+    "arxiv": "2603.05396",
+    "area": [
+      "learning"
+    ]
+  },
+  {
+    "id": "interference",
+    "title": "Identification and estimation of heterogeneous interference effects under unknown network",
+    "authors": [
+      "Y. Zhang",
+      "J.-P. Onnela",
+      "S. Sun",
+      "R. Wang"
+    ],
+    "equal": [],
+    "corresponding": [
+      2,
+      3
+    ],
+    "year": 2025,
+    "type": "preprint",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2510.10508",
+    "arxiv": "2510.10508",
+    "area": [
+      "causal"
+    ]
+  },
+  {
+    "id": "endogenous-exposures",
+    "title": "Causal effect identification and inference with endogenous exposures and a light-tailed error",
+    "authors": [
+      "R. Wang",
+      "W. Miao"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2025,
+    "type": "preprint",
+    "venue": "arXiv",
+    "details": "Under review",
+    "url": "https://arxiv.org/abs/2408.06211",
+    "arxiv": "2408.06211",
+    "area": [
+      "causal"
+    ]
+  }
+]

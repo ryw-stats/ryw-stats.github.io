@@ -1,24 +1,9 @@
-# main links links
 main:
-#  - title: "News"
-#    url: /publications/
-   
-#  - title: "Blog Posts"
-#    url: /year-archive/
-        
   - title: "Research"
     url: /cv/
-    
- # - title: "Projects"
- #   url: /talks/    
-
-  #- title: "Portfolio"
-   # url: /portfolio/
-  
-  #- title: "Teaching"
-  #  url: /teaching/    
-        
-
-    
-
-    
+  - title: "Talks"
+    url: /talks/
+  - title: "Software"
+    url: /software/
+  - title: "CV"
+    url: /CV-Ruoyu.pdf

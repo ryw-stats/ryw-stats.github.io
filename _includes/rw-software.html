@@ -1,0 +1,14 @@
+<div class="wrap">
+  <div class="intro"><h1>Software</h1><a href="https://github.com/ryw-stats"><svg class="icon " aria-hidden="true"><use href="#i-github"/></svg> GitHub <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+  <div class="tools">
+    {% for paper in site.data.papers %}{% if paper.software %}
+      <article class="tool" id="{{ paper.id }}">
+        <img width="360" height="126" src="/assets/ruoyu/{{ paper.software.art }}.svg" alt="">
+        <div><h2>{{ paper.software.name }}</h2>
+          <p>{{ paper.software.description | escape }}</p>
+          <div class="links"><a href="{{ paper.code }}"><svg class="icon " aria-hidden="true"><use href="#i-github"/></svg> Source code</a><a href="{{ paper.url }}">Read the paper <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+        </div>
+      </article>
+    {% endif %}{% endfor %}
+  </div>
+</div>

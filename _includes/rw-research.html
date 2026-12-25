@@ -1,0 +1,20 @@
+<div class="wrap catalog">
+  <div class="intro">
+    <h1>Research</h1>
+    <a href="https://scholar.google.com/citations?user=1mO8fMgAAAAJ&amp;hl=en"><svg class="icon " aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a>
+  </div>
+  <div class="filters enhanced" hidden>
+    <label class="query"><svg class="icon " aria-hidden="true"><use href="#i-search"/></svg><input type="search" aria-label="Search publications" placeholder="Search by title, author, journal or year"></label>
+    <select aria-label="Research area" id="area">
+      <option value="">All research areas</option><option value="fusion">Data fusion</option>
+      <option value="causal">Causal inference</option><option value="learning">Statistical learning</option>
+    </select>
+    <select aria-label="Publication type" id="type">
+      <option value="">All publication types</option><option value="journal">Journal articles</option>
+      <option value="conference">Conference papers</option><option value="revision">Invited revisions</option><option value="preprint">Preprints</option>
+    </select>
+  </div>
+  <div class="status"><div><span role="status" id="count">{{ site.data.papers | size }} works</span><button id="reset" hidden>Clear filters</button></div>{% include rw-legend.html %}</div>
+  <div class="records">{% for paper in site.data.papers %}{% include rw-paper.html %}{% endfor %}</div>
+  <p id="empty" hidden>No papers match your search. Try a different name or clear the filters.</p>
+</div>

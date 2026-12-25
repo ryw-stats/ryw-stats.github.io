@@ -1,0 +1,67 @@
+<section class="hero" aria-labelledby="name">
+  <div class="wrap hero-inner">
+    <div class="identity">
+      <h1 id="name">Ruoyu Wang <span lang="zh-Hans">王若宇</span></h1>
+      <p class="position">Assistant Professor</p>
+      <a class="affiliation" href="https://www.stat.tsinghua.edu.cn/en/info/1023/1850.htm">Department of Statistics and Data Science<br>Tsinghua University <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a>
+    </div>
+    <div class="portrait">
+      <img src="/images/Ruoyu_Portland-Turbo.png" width="755" height="755" alt="Ruoyu Wang" fetchpriority="high">
+    </div>
+    <div class="summary">
+      <p>I develop statistical methods to combine data from different populations and to estimate causal effects when important confounders go unmeasured.</p>
+      <div class="profiles">
+        <a class="email" title="ruoyuwang@mail.tsinghua.edu.cn" href="mailto:ruoyuwang@mail.tsinghua.edu.cn"><svg class="icon " aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?user=1mO8fMgAAAAJ&amp;hl=en"><svg class="icon " aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a>
+        <a href="https://github.com/ryw-stats"><svg class="icon " aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+        <a href="https://orcid.org/0000-0002-4561-2954"><svg class="icon " aria-hidden="true"><use href="#i-orcid"/></svg>ORCID</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <aside class="recruit" aria-label="PhD recruitment">
+    <svg class="icon " aria-hidden="true"><use href="#i-horn"/></svg><p><strong>I’m recruiting PhD students</strong> interested in data integration, transfer learning, causal inference, or AI for precision medicine.</p>
+    <a href="mailto:ruoyuwang@mail.tsinghua.edu.cn?subject=Prospective%20PhD%20student">Get in touch <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a>
+  </aside>
+  <section class="areas" id="research-interests">
+    <div class="heading"><h2>Research interests</h2><a href="/cv/">All publications <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="topics">
+      <a href="/cv/?area=fusion">
+        <img src="/assets/ruoyu/fusion.svg" width="360" height="126" alt="">
+        <h3>Data fusion <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
+        <p>How can we combine studies when their populations differ or some sources are biased?</p>
+      </a>
+      <a href="/cv/?area=causal">
+        <img src="/assets/ruoyu/causal.svg" width="360" height="126" alt="">
+        <h3>Causal inference <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
+        <p>What can genetic variants and other instruments tell us about the causes of disease?</p>
+      </a>
+      <a href="/cv/?area=learning">
+        <img src="/assets/ruoyu/learning.svg" width="360" height="126" alt="">
+        <h3>Statistical learning <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></h3>
+        <p>When can synthetic data or a carefully chosen subsample improve statistical inference?</p>
+      </a>
+    </div>
+  </section>
+  <section class="block" id="representative-papers">
+    <div class="heading"><h2>Selected publications</h2><a href="/cv/">View all <svg class="icon " aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    <div class="records">
+      {% for paper in site.data.papers %}{% if paper.featured %}{% include rw-paper.html %}{% endif %}{% endfor %}
+    </div>
+    {% include rw-legend.html %}
+  </section>
+  <section class="block background" id="education">
+    <div class="heading"><h2>Academic background</h2><a href="/CV-Ruoyu.pdf">Full CV <svg class="icon external" aria-hidden="true"><use href="#i-out"/></svg></a></div>
+    <dl>
+      <div><dt>2026 – present</dt><dd><strong>Assistant Professor (tenure-track)</strong>Department of Statistics and Data Science, Tsinghua University</dd></div>
+      <div><dt>2022 – 2026</dt><dd><strong>Postdoctoral Fellow</strong>Department of Biostatistics, Harvard T.H. Chan School of Public Health<br>Advised by <a href="https://hsph.harvard.edu/profile/xihong-lin/">Xihong Lin</a></dd></div>
+      <div><dt>2017 – 2022</dt><dd><strong>PhD in Probability and Mathematical Statistics</strong>Academy of Mathematics and Systems Science, Chinese Academy of Sciences<br>Advised by Qihua Wang</dd></div>
+      <div><dt>2013 – 2017</dt><dd><strong>BS in Statistics</strong>Nankai University</dd></div>
+    </dl>
+    <details id="service"><summary>Academic visits and service</summary>
+      <p>I visited the Department of Statistics at Rutgers University in March 2025. I chaired sessions at the 2026 ICSA Applied Statistics Symposium and the 2024 Joint Statistical Meetings.</p>
+      <p>I have reviewed for <em>Biometrika</em>, <em>Biometrics</em>, <em>JASA</em>, <em>JMLR</em>, the <em>Journal of Computational and Graphical Statistics</em>, <em>Statistics in Medicine</em>, <em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, and CVPR.</p>
+    </details>
+  </section>
+</div>

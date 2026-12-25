@@ -1,0 +1,131 @@
+[
+  {
+    "date": "Dec 2026",
+    "venue": "Beijing Mathematical Society Annual Meeting, Beijing University of Chemical Technology",
+    "type": "Invited talk",
+    "title": "Probability and Statistics session",
+    "url": "https://math.pku.edu.cn/bms/docs/2026-11/0374445f41b94c8b8b1b48776855f8ce.pdf#page=4"
+  },
+  {
+    "date": "Oct 2026",
+    "venue": "Peking University, Probability and Statistics Seminar",
+    "type": "Seminar",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics",
+    "url": "https://math.pku.edu.cn/kxyj/xsbg/tlb/probabilityandstatistics/172847.htm"
+  },
+  {
+    "date": "Oct 2026",
+    "venue": "14th National Conference on Probability and Statistics",
+    "type": "Invited talk",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics"
+  },
+  {
+    "date": "Aug 2026",
+    "venue": "Joint Statistical Meetings",
+    "type": "Conference talk",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation",
+    "url": "https://ww2.amstat.org/meetings/jsm/2026/onlineprogram/person.cfm?id=21173"
+  },
+  {
+    "date": "Jun 2026",
+    "venue": "ICSA Applied Statistics Symposium",
+    "type": "Invited talk",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics",
+    "url": "https://symposium2026.icsa.org/program/"
+  },
+  {
+    "date": "Jun 2026",
+    "venue": "ICSA Applied Statistics Symposium, Arlington, VA",
+    "type": "Session chair",
+    "title": "Advanced statistical and machine learning methods for analyzing real world data",
+    "url": "https://symposium2026.icsa.org/program/"
+  },
+  {
+    "date": "Dec 2025",
+    "venue": "International Joint Conference CFE-CMStatistics",
+    "type": "Invited talk",
+    "title": "Denoising data with measurement error using a reproducing kernel-based diffusion model"
+  },
+  {
+    "date": "Aug 2025",
+    "venue": "International Conference on Econometrics and Statistics",
+    "type": "Invited talk",
+    "title": "Causal effect identification and inference with endogenous exposures and a light-tailed error"
+  },
+  {
+    "date": "Aug 2025",
+    "venue": "Joint Statistical Meetings",
+    "type": "Conference talk",
+    "title": "A maximin optimal approach for sampling designs in two-phase studies",
+    "url": "https://ww2.amstat.org/meetings/jsm/2025/onlineprogram/session.cfm?id=2495"
+  },
+  {
+    "date": "Apr 2025",
+    "venue": "Diabetes StatClin Meeting",
+    "type": "Invited talk",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics"
+  },
+  {
+    "date": "Mar 2025",
+    "venue": "University of Pennsylvania, Center for Causal Inference Seminar",
+    "type": "Seminar",
+    "title": "Extreme-based causal effect learning with endogenous exposures and a light-tailed error",
+    "url": "https://dbei.med.upenn.edu/center-of-excellence/cci/events/"
+  },
+  {
+    "date": "Aug 2024",
+    "venue": "Joint Statistical Meetings",
+    "type": "Conference talk",
+    "title": "Debiased estimating equation method for versatile and efficient Mendelian randomization",
+    "url": "https://ww2.amstat.org/meetings/jsm/2024/onlineprogram/person.cfm?id=3964"
+  },
+  {
+    "date": "Aug 2024",
+    "venue": "Joint Statistical Meetings, Portland, OR",
+    "type": "Session chair",
+    "title": "Techniques and case studies to address missing data complications in scientific studies",
+    "url": "https://ww2.amstat.org/meetings/jsm/2024/onlineprogram/person.cfm?id=3964"
+  },
+  {
+    "date": "Jul 2024",
+    "venue": "IMS-China",
+    "type": "Invited talk",
+    "title": "Divide-and-shrink: A heterogeneity-agnostic approach for safe data integration"
+  },
+  {
+    "date": "Jul 2024",
+    "venue": "International Conference on Frontiers of Data Science",
+    "type": "Invited talk",
+    "title": "Extreme-based causal effect learning with endogenous exposures and a light-tailed error"
+  },
+  {
+    "date": "Jul 2024",
+    "venue": "2nd Joint Conference on Statistics and Data Science in China",
+    "type": "Invited talk",
+    "title": "Debiased estimating equation method for versatile and efficient Mendelian randomization using large numbers of correlated weak and invalid instruments"
+  },
+  {
+    "date": "Mar 2024",
+    "venue": "ENAR Spring Meeting",
+    "type": "Conference talk",
+    "title": "DEEM: A flexible and efficient method for summary statistics-based Mendelian randomization"
+  },
+  {
+    "date": "Jul 2023",
+    "venue": "1st Joint Conference on Statistics and Data Science in China",
+    "type": "Invited talk",
+    "title": "Debiased estimating equation method for summary statistics-based Mendelian randomization"
+  },
+  {
+    "date": "Dec 2021",
+    "venue": "International Workshop on Statistical Theory and Related Fields",
+    "type": "Conference talk",
+    "title": "Sharp bounds for variance of the treatment effect estimators in finite population in the presence of covariates"
+  },
+  {
+    "date": "Jul 2021",
+    "venue": "Chinese Association for Applied Statistics, High-Dimensional Statistics Symposium",
+    "type": "Conference talk",
+    "title": "Characterization of excess risk for locally strongly convex population risk"
+  }
+]
