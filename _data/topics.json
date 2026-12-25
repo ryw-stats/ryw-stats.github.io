@@ -11,7 +11,7 @@
       {
         "id": "causal",
         "name": "Causal inference",
-        "question": "How to identify causal pathways and infer causal effects in the presence of unmeasured variables?"
+        "question": "How can we identify causal pathways and infer causal effects when the available information is weak or incomplete?"
       },
       {
         "id": "learning",
