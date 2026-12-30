@@ -28,7 +28,10 @@
         </select>
         <select aria-label="Publication type" id="type">
           <option value="">All publication types</option><option value="journal">Journal articles</option>
-          <option value="conference">Conference papers</option><option value="revision">Invited revisions</option><option value="preprint">Preprints</option>
+          <option value="conference">Conference papers</option>
+          {% assign revisions = site.data.papers | where: "type", "revision" %}
+          {% if revisions.size > 0 %}<option value="revision">Invited revisions</option>{% endif %}
+          <option value="preprint">Preprints</option>
         </select>
       </div>
       <div class="status"><div><span role="status" id="count">{{ site.data.papers | size }} works</span><button id="reset" hidden>Clear filters</button></div>{% include rw-legend.html %}</div>

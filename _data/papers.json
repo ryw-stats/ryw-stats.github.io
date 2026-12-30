@@ -24,7 +24,7 @@
       "genetics"
     ],
     "keywords": "DEEM JASA MR Mendelian randomisation instrumental variables IV weak instruments SNPs horizontal pleiotropy summary statistics one-sample two-sample",
-    "featured": 1,
+    "featured": 2,
     "software": {
       "name": "MR.DEEM",
       "art": "causal",
@@ -57,7 +57,7 @@
       "large-scale"
     ],
     "keywords": "JMLR MAS moment assisted maximum likelihood estimation big data",
-    "featured": 2
+    "featured": 3
   },
   {
     "id": "tail-likelihood",
@@ -86,7 +86,7 @@
       "genetics"
     ],
     "keywords": "JASA TLR multiple testing FDR false discovery rate DNA methylation CpG epigenetics EWAS",
-    "featured": 6
+    "featured": 7
   },
   {
     "id": "cox-subsampling",
@@ -138,7 +138,36 @@
       "fusion"
     ],
     "keywords": "JASA data integration efficiency bound external summary data transportability",
-    "featured": 5
+    "featured": 6
+  },
+  {
+    "id": "divide-and-shrink",
+    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics",
+    "authors": [
+      "R. Wang",
+      "X. Lin"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2026,
+    "type": "journal",
+    "venue": "Journal of the Royal Statistical Society, Series B (Statistical Methodology)",
+    "details": "in press",
+    "url": "https://arxiv.org/abs/2606.08981",
+    "arxiv": "2606.08981",
+    "code": "https://github.com/ryw-stats/dShrink",
+    "area": [
+      "fusion"
+    ],
+    "keywords": "dShrink JRSSB summary data data integration transfer learning shrinkage population heterogeneity",
+    "software": {
+      "name": "dShrink",
+      "art": "fusion",
+      "description": "R scripts to reproduce the simulations and data analyses in our study of transfer estimation. The method combines summary statistics from a target population and external populations."
+    },
+    "featured": 1
   },
   {
     "id": "causal-attribution",
@@ -282,7 +311,7 @@
       "fusion",
       "mr"
     ],
-    "featured": 3,
+    "featured": 4,
     "keywords": "meta-analysis distributed estimation data integration Mendelian randomisation MR invalid instruments"
   },
   {
@@ -307,7 +336,7 @@
       "large-scale"
     ],
     "keywords": "JMLR kernel sieve distributed computing missing outcomes scalable estimation big data",
-    "featured": 4
+    "featured": 5
   },
   {
     "id": "two-stage",
@@ -475,35 +504,6 @@
       "learning"
     ],
     "keywords": "CVPR OOD domain generalization distribution shift causal invariance robust prediction",
-    "featured": 7
-  },
-  {
-    "id": "divide-and-shrink",
-    "title": "Divide-and-shrink: An efficient and heterogeneity-agnostic approach for transfer estimation using summary statistics",
-    "authors": [
-      "R. Wang",
-      "X. Lin"
-    ],
-    "equal": [],
-    "corresponding": [
-      1
-    ],
-    "year": 2026,
-    "type": "revision",
-    "venue": "Journal of the Royal Statistical Society, Series B (Statistical Methodology)",
-    "details": "Revision invited",
-    "url": "https://arxiv.org/abs/2606.08981",
-    "arxiv": "2606.08981",
-    "code": "https://github.com/ryw-stats/dShrink",
-    "area": [
-      "fusion"
-    ],
-    "keywords": "dShrink JRSSB summary data data integration transfer learning shrinkage population heterogeneity",
-    "software": {
-      "name": "dShrink",
-      "art": "fusion",
-      "description": "R scripts to reproduce the simulations and data analyses in our study of transfer estimation. The method combines summary statistics from a target population and external populations."
-    },
     "featured": 8
   },
   {
@@ -767,6 +767,29 @@
     "keywords": "generative models artificial intelligence uncertainty quantification review"
   },
   {
+    "id": "endogenous-exposures",
+    "title": "Extreme-Based Causal Effect Identification and Inference with Endogenous Exposures and a Light-Tailed Error",
+    "authors": [
+      "R. Wang",
+      "W. Miao"
+    ],
+    "equal": [],
+    "corresponding": [
+      1
+    ],
+    "year": 2026,
+    "type": "preprint",
+    "venue": "arXiv",
+    "details": "Under review",
+    "url": "https://arxiv.org/abs/2408.06211",
+    "arxiv": "2408.06211",
+    "area": [
+      "causal"
+    ],
+    "keywords": "endogeneity extreme quantile regression identification",
+    "featured": 9
+  },
+  {
     "id": "interference",
     "title": "Identification and estimation of heterogeneous interference effects under unknown network",
     "authors": [
@@ -789,28 +812,5 @@
       "causal"
     ],
     "keywords": "spillover effects latent groups network interference causal identification"
-  },
-  {
-    "id": "endogenous-exposures",
-    "title": "Causal effect identification and inference with endogenous exposures and a light-tailed error",
-    "authors": [
-      "R. Wang",
-      "W. Miao"
-    ],
-    "equal": [],
-    "corresponding": [
-      1
-    ],
-    "year": 2025,
-    "type": "preprint",
-    "venue": "arXiv",
-    "details": "Under review",
-    "url": "https://arxiv.org/abs/2408.06211",
-    "arxiv": "2408.06211",
-    "area": [
-      "causal"
-    ],
-    "keywords": "endogeneity extreme quantile regression identification",
-    "featured": 9
   }
 ]
